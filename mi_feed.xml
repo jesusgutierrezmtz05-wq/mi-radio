@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Mi Radio Personal</title>
+    <link>http://stream5.305stream.com:6064/25200.stream</link>
+    <description>Streaming en vivo para Alexa</description>
+    <item>
+      <title>Emisión en Directo</title>
+      <enclosure url="http://stream5.305stream.com:6064/25200.stream" length="0" type="audio/mpeg"/>
+      <guid>http://stream5.305stream.com:6064/25200.stream</guid>
+    </item>
+  </channel>
+</rss>
